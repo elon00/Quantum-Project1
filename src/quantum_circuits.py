@@ -4,10 +4,9 @@ Quantum Circuit Builder Module
 This module provides a high-level interface for building and managing quantum circuits.
 """
 
-from typing import List, Dict, Any, Optional
-from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister
-from qiskit.circuit import Instruction
-import numpy as np
+from typing import Any, List, Optional
+
+from qiskit import QuantumCircuit
 
 
 class QuantumCircuitBuilder:

@@ -4,13 +4,14 @@ Quantum Simulator Module
 This module provides simulation capabilities for quantum circuits with various backends.
 """
 
-from typing import Dict, List, Optional, Any, Union
-from qiskit import QuantumCircuit, transpile
-from qiskit_aer import AerSimulator
-from qiskit.visualization import plot_histogram, plot_bloch_multivector
-from qiskit.quantum_info import Statevector
+from typing import Any, Dict, List, Optional
+
 import matplotlib.pyplot as plt
 import numpy as np
+from qiskit import QuantumCircuit, transpile
+from qiskit.quantum_info import Statevector
+from qiskit.visualization import plot_bloch_multivector, plot_histogram
+from qiskit_aer import AerSimulator
 
 
 class QuantumSimulator:

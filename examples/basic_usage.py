@@ -5,17 +5,16 @@ This module demonstrates how to use the quantum computing library
 for creating and simulating quantum circuits.
 """
 
-import sys
 import os
+import sys
 
 # Add parent directory to path for imports
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 
-from src.quantum_gates import QuantumGates
+import numpy as np
+
 from src.quantum_circuits import QuantumCircuitBuilder
 from src.quantum_simulator import QuantumSimulator
-from qiskit import QuantumCircuit
-import numpy as np
 
 
 def example_bell_state():

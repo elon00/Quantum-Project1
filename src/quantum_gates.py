@@ -5,10 +5,9 @@ This module provides a comprehensive collection of quantum gates and operations
 for quantum circuit construction and manipulation.
 """
 
-from typing import List, Optional, Tuple
+from typing import List
+
 from qiskit import QuantumCircuit
-from qiskit.circuit import Gate
-import numpy as np
 
 
 class QuantumGates:
