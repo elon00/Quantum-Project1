@@ -175,7 +175,7 @@ def main():
         print("All examples completed successfully!")
         print("="*60 + "\n")
         
-    except Exception as e:
+    except (RuntimeError, ValueError, TypeError, OSError) as e:
         print(f"\nError running examples: {e}")
         import traceback
         traceback.print_exc()

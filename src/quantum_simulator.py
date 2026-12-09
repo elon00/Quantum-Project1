@@ -1,10 +1,12 @@
+from __future__ import annotations
+
 """
 Quantum Simulator Module
 
 This module provides simulation capabilities for quantum circuits with various backends.
 """
 
-from typing import Any, Dict, List, Optional
+from typing import Any
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -36,7 +38,7 @@ class QuantumSimulator:
         self.last_result = None
         self.last_counts = None
     
-    def run(self, circuit: QuantumCircuit, shots: Optional[int] = None) -> Dict[str, int]:
+    def run(self, circuit: QuantumCircuit, shots: int | None = None) -> dict[str, int]:
         """
         Run the quantum circuit simulation.
         
@@ -59,7 +61,7 @@ class QuantumSimulator:
         
         return self.last_counts
     
-    def get_counts(self) -> Optional[Dict[str, int]]:
+    def get_counts(self) -> dict[str, int] | None:
         """
         Get the measurement counts from the last simulation.
         
@@ -68,7 +70,7 @@ class QuantumSimulator:
         """
         return self.last_counts
     
-    def get_probabilities(self) -> Optional[Dict[str, float]]:
+    def get_probabilities(self) -> dict[str, float] | None:
         """
         Get normalized probabilities from the last simulation.
         
@@ -99,9 +101,9 @@ class QuantumSimulator:
         statevector = Statevector.from_instruction(qc_copy)
         return statevector
     
-    def plot_histogram(self, counts: Optional[Dict[str, int]] = None, 
+    def plot_histogram(self, counts: dict[str, int] | None = None, 
                        title: str = "Measurement Results", 
-                       save_path: Optional[str] = None) -> Any:
+                       save_path: str | None = None) -> Any:
         """
         Plot histogram of measurement results.
         
@@ -126,7 +128,7 @@ class QuantumSimulator:
         return fig
     
     def plot_bloch_sphere(self, circuit: QuantumCircuit, 
-                          save_path: Optional[str] = None) -> Any:
+                          save_path: str | None = None) -> Any:
         """
         Plot the quantum state on Bloch sphere(s).
         
@@ -145,7 +147,7 @@ class QuantumSimulator:
         
         return fig
     
-    def analyze_results(self, counts: Optional[Dict[str, int]] = None) -> Dict[str, Any]:
+    def analyze_results(self, counts: dict[str, int] | None = None) -> dict[str, Any]:
         """
         Analyze simulation results and provide statistics.
         
@@ -181,9 +183,9 @@ class QuantumSimulator:
         
         return analysis
     
-    def compare_circuits(self, circuits: List[QuantumCircuit], 
-                        labels: Optional[List[str]] = None,
-                        shots: Optional[int] = None) -> Dict[str, Dict[str, int]]:
+    def compare_circuits(self, circuits: list[QuantumCircuit], 
+                        labels: list[str] | None = None,
+                        shots: int | None = None) -> dict[str, dict[str, int]]:
         """
         Run and compare multiple quantum circuits.
         
