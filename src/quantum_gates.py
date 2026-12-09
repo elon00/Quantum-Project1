@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Quantum Gates Module
 
@@ -5,10 +7,8 @@ This module provides a comprehensive collection of quantum gates and operations
 for quantum circuit construction and manipulation.
 """
 
-from typing import List, Optional, Tuple
+
 from qiskit import QuantumCircuit
-from qiskit.circuit import Gate
-import numpy as np
 
 
 class QuantumGates:
@@ -210,7 +210,7 @@ class QuantumGates:
         return circuit
     
     @staticmethod
-    def create_ghz_state(circuit: QuantumCircuit, qubits: List[int]) -> QuantumCircuit:
+    def create_ghz_state(circuit: QuantumCircuit, qubits: list[int]) -> QuantumCircuit:
         """
         Create a GHZ state (generalized Bell state for multiple qubits).
         

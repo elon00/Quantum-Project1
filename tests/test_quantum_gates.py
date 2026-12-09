@@ -2,17 +2,19 @@
 Unit tests for quantum gates module.
 """
 
-import pytest
-import sys
 import os
+import sys
+
+import pytest
 
 # Add src to path
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src')))
 
-from quantum_gates import QuantumGates
+import numpy as np
 from qiskit import QuantumCircuit
 from qiskit.quantum_info import Statevector
-import numpy as np
+
+from quantum_gates import QuantumGates
 
 
 class TestQuantumGates:

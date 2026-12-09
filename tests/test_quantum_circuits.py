@@ -2,15 +2,17 @@
 Unit tests for quantum circuits module.
 """
 
-import pytest
-import sys
 import os
+import sys
+
+import pytest
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src')))
 
-from quantum_circuits import QuantumCircuitBuilder
-from qiskit.quantum_info import Statevector
 import numpy as np
+from qiskit.quantum_info import Statevector
+
+from quantum_circuits import QuantumCircuitBuilder
 
 
 class TestQuantumCircuitBuilder:

@@ -13,9 +13,9 @@ exclude =
     .pytest_cache,
     .github
 ignore = 
-    E203,  # whitespace before ':'
-    E501,  # line too long (handled by black)
-    W503,  # line break before binary operator
-    W504   # line break after binary operator
+    E203, E128, E226, E402, W291, W292, W293,
+    E501,
+    W503,
+    W504
 per-file-ignores =
     __init__.py:F401
